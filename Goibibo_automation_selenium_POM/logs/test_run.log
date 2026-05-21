@@ -1,0 +1,170 @@
+2026-05-21 12:12:32,250 - conftest - INFO - Launching browser...
+2026-05-21 12:12:32,250 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 12:12:35,289 - test_e2e - INFO - Reading guest and payment test data
+2026-05-21 12:12:35,323 - test_e2e - INFO - Test data loaded
+2026-05-21 12:12:40,185 - test_e2e - INFO - Website Opened
+2026-05-21 12:12:40,728 - test_e2e - INFO - Initial Popup Closed
+2026-05-21 12:12:45,291 - test_e2e - INFO - Hotels page opened directly
+2026-05-21 12:13:12,198 - test_e2e - INFO - Phuket destination selected and hotel search submitted
+2026-05-21 12:13:24,605 - test_e2e - INFO - Popup closed on hotels page
+2026-05-21 12:13:24,696 - test_e2e - INFO - Hotel filters applied
+2026-05-21 12:13:50,306 - conftest - ERROR - Test FAILED: test_complete_hotel_booking_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_complete_hotel_booking_flow_20260521_121350_096833.png
+2026-05-21 12:13:50,349 - conftest - INFO - Browser closed.
+2026-05-21 12:17:55,300 - conftest - INFO - Launching browser...
+2026-05-21 12:17:55,300 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 12:17:58,470 - test_e2e - INFO - Reading guest and payment test data
+2026-05-21 12:17:58,497 - test_e2e - INFO - Test data loaded
+2026-05-21 12:17:59,637 - conftest - ERROR - Test FAILED: test_complete_hotel_booking_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_complete_hotel_booking_flow_20260521_121759_554933.png
+2026-05-21 12:17:59,644 - conftest - INFO - Browser closed.
+2026-05-21 12:27:48,349 - conftest - INFO - Launching browser...
+2026-05-21 12:27:48,349 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 12:27:51,288 - test_e2e - INFO - Reading guest and payment test data
+2026-05-21 12:27:51,323 - test_e2e - INFO - Test data loaded
+2026-05-21 12:28:02,701 - test_e2e - INFO - Website Opened
+2026-05-21 12:28:02,965 - test_e2e - INFO - Initial Popup Closed
+2026-05-21 12:28:04,835 - test_e2e - INFO - Hotels page opened directly
+2026-05-21 12:28:32,241 - test_e2e - INFO - Phuket destination selected and hotel search submitted
+2026-05-21 12:28:44,583 - test_e2e - INFO - Popup closed on hotels page
+2026-05-21 12:28:44,667 - test_e2e - INFO - Hotel filters applied
+2026-05-21 12:29:10,139 - conftest - ERROR - Test FAILED: test_complete_hotel_booking_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_complete_hotel_booking_flow_20260521_122909_981760.png
+2026-05-21 12:29:10,145 - conftest - INFO - Browser closed.
+2026-05-21 12:34:35,070 - conftest - INFO - Launching browser...
+2026-05-21 12:34:35,071 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 12:34:43,704 - test_e2e - INFO - Reading guest and payment test data
+2026-05-21 12:34:44,162 - test_e2e - INFO - Test data loaded
+2026-05-21 12:34:45,489 - conftest - ERROR - Test FAILED: test_complete_hotel_booking_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_complete_hotel_booking_flow_20260521_123445_417106.png
+2026-05-21 12:34:45,495 - conftest - INFO - Browser closed.
+2026-05-21 12:55:46,389 - conftest - INFO - Launching browser...
+2026-05-21 12:55:46,389 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 12:55:49,263 - test_e2e - INFO - Reading guest and payment test data
+2026-05-21 12:55:49,295 - test_e2e - INFO - Test data loaded
+2026-05-21 12:56:00,654 - test_e2e - INFO - Website Opened
+2026-05-21 12:56:00,869 - test_e2e - INFO - Initial Popup Closed
+2026-05-21 12:56:04,495 - test_e2e - INFO - Hotels page opened directly
+2026-05-21 12:56:29,649 - test_e2e - INFO - Phuket destination selected and hotel search submitted
+2026-05-21 12:56:41,971 - test_e2e - INFO - Popup closed on hotels page
+2026-05-21 12:56:42,045 - test_e2e - INFO - Hotel filters applied
+2026-05-21 12:56:42,472 - test_e2e - INFO - First hotel selected
+2026-05-21 12:56:42,479 - test_e2e - INFO - Switched to hotel details window
+2026-05-21 12:56:47,612 - test_e2e - INFO - Popup closed on hotel details page
+2026-05-21 12:57:37,670 - conftest - ERROR - Test FAILED: test_complete_hotel_booking_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_complete_hotel_booking_flow_20260521_125737_538794.png
+2026-05-21 12:57:37,675 - conftest - INFO - Browser closed.
+2026-05-21 13:34:00,152 - conftest - INFO - Launching browser...
+2026-05-21 13:34:00,153 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 13:34:03,018 - test_e2e - INFO - Reading guest and payment test data
+2026-05-21 13:34:03,054 - test_e2e - INFO - Test data loaded
+2026-05-21 13:34:09,074 - test_e2e - INFO - Website Opened
+2026-05-21 13:34:09,564 - test_e2e - INFO - Initial Popup Closed
+2026-05-21 13:34:13,489 - test_e2e - INFO - Hotels page opened directly
+2026-05-21 13:34:39,334 - test_e2e - INFO - City entered and hotel search submitted
+2026-05-21 13:34:51,642 - test_e2e - INFO - Popup closed on hotels page
+2026-05-21 13:34:51,709 - test_e2e - INFO - Hotel filters applied
+2026-05-21 13:34:52,478 - conftest - ERROR - Test FAILED: test_complete_hotel_booking_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_complete_hotel_booking_flow_20260521_133452_409164.png
+2026-05-21 13:34:52,484 - conftest - INFO - Browser closed.
+2026-05-21 14:05:25,611 - conftest - INFO - Launching browser...
+2026-05-21 14:05:25,612 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 14:05:28,461 - test_e2e - INFO - Reading guest and payment test data
+2026-05-21 14:05:28,488 - test_e2e - INFO - Test data loaded
+2026-05-21 14:05:36,075 - test_e2e - INFO - Website Opened
+2026-05-21 14:05:36,293 - test_e2e - INFO - Initial Popup Closed
+2026-05-21 14:05:41,850 - test_e2e - INFO - Hotels page opened directly
+2026-05-21 14:06:34,128 - conftest - ERROR - Test FAILED: test_complete_hotel_booking_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_complete_hotel_booking_flow_20260521_140633_790498.png
+2026-05-21 14:06:34,136 - conftest - INFO - Browser closed.
+2026-05-21 14:06:36,471 - conftest - INFO - Launching browser...
+2026-05-21 14:06:36,471 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 14:06:40,908 - conftest - ERROR - Test FAILED: test_empty_guest_details_cannot_proceed - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_empty_guest_details_cannot_proceed_20260521_140640_788767.png
+2026-05-21 14:06:40,914 - conftest - INFO - Browser closed.
+2026-05-21 14:06:43,085 - conftest - INFO - Launching browser...
+2026-05-21 14:06:43,085 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 14:06:47,658 - conftest - ERROR - Test FAILED: test_invalid_card_details_are_rejected - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_invalid_card_details_are_rejected_20260521_140647_548977.png
+2026-05-21 14:06:47,663 - conftest - INFO - Browser closed.
+2026-05-21 14:06:49,834 - conftest - INFO - Launching browser...
+2026-05-21 14:06:49,834 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 14:06:53,777 - conftest - ERROR - Test FAILED: test_open_website - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_open_website_20260521_140653_662248.png
+2026-05-21 14:06:53,782 - conftest - INFO - Browser closed.
+2026-05-21 14:06:55,943 - conftest - INFO - Launching browser...
+2026-05-21 14:06:55,943 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 14:06:59,900 - conftest - ERROR - Test FAILED: test_close_popup - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_close_popup_20260521_140659_777206.png
+2026-05-21 14:06:59,904 - conftest - INFO - Browser closed.
+2026-05-21 14:07:02,115 - conftest - INFO - Launching browser...
+2026-05-21 14:07:02,116 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 14:07:06,090 - conftest - ERROR - Test FAILED: test_open_hotels_section - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_open_hotels_section_20260521_140705_958050.png
+2026-05-21 14:07:06,094 - conftest - INFO - Browser closed.
+2026-05-21 14:07:08,299 - conftest - INFO - Launching browser...
+2026-05-21 14:07:08,300 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 14:07:12,667 - conftest - ERROR - Test FAILED: test_search_hotels_with_city_destination - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_search_hotels_with_city_destination_20260521_140712_557465.png
+2026-05-21 14:07:12,671 - conftest - INFO - Browser closed.
+2026-05-21 14:07:14,836 - conftest - INFO - Launching browser...
+2026-05-21 14:07:14,836 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 14:07:19,109 - conftest - ERROR - Test FAILED: test_apply_filters_and_select_first_hotel - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_apply_filters_and_select_first_hotel_20260521_140718_990449.png
+2026-05-21 14:07:19,113 - conftest - INFO - Browser closed.
+2026-05-21 14:25:22,611 - conftest - INFO - Launching browser...
+2026-05-21 14:25:22,612 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 14:25:25,843 - test_e2e - INFO - Reading guest and payment test data
+2026-05-21 14:25:25,869 - test_e2e - INFO - Test data loaded
+2026-05-21 14:25:32,372 - test_e2e - INFO - Website Opened
+2026-05-21 14:25:32,670 - test_e2e - INFO - Initial Popup Closed
+2026-05-21 14:25:35,893 - test_e2e - INFO - Hotels page opened directly
+2026-05-21 14:26:24,901 - conftest - ERROR - Test FAILED: test_complete_hotel_booking_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_complete_hotel_booking_flow_20260521_142624_711666.png
+2026-05-21 14:26:24,908 - conftest - INFO - Browser closed.
+2026-05-21 14:43:50,672 - conftest - INFO - Launching browser...
+2026-05-21 14:43:50,672 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 14:43:53,879 - test_e2e - INFO - Reading guest and payment test data
+2026-05-21 14:43:53,904 - test_e2e - INFO - Test data loaded
+2026-05-21 14:43:58,746 - test_e2e - INFO - Website Opened
+2026-05-21 14:43:59,046 - test_e2e - INFO - Initial Popup Closed
+2026-05-21 14:44:00,980 - test_e2e - INFO - Hotels page opened directly
+2026-05-21 14:44:24,723 - test_e2e - INFO - City entered and hotel search submitted
+2026-05-21 14:44:37,035 - test_e2e - INFO - Popup closed on hotels page
+2026-05-21 14:44:52,856 - conftest - ERROR - Test FAILED: test_complete_hotel_booking_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_complete_hotel_booking_flow_20260521_144452_719297.png
+2026-05-21 14:44:52,862 - conftest - INFO - Browser closed.
+2026-05-21 15:51:30,511 - conftest - INFO - Launching browser...
+2026-05-21 15:51:30,512 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 15:51:38,775 - test_positive - INFO - Website Opened
+2026-05-21 15:51:39,061 - test_positive - INFO - Initial popup closed
+2026-05-21 15:51:39,444 - test_positive - INFO - Hotels menu clicked
+2026-05-21 15:51:39,461 - test_positive - INFO - Hotels section opened successfully
+2026-05-21 15:51:39,577 - conftest - INFO - Test PASSED: test_open_hotels_section - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\passed\test_open_hotels_section_20260521_155139_463729.png
+2026-05-21 15:51:39,582 - conftest - INFO - Browser closed.
+2026-05-21 15:51:41,778 - conftest - INFO - Launching browser...
+2026-05-21 15:51:41,779 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 15:51:46,709 - conftest - ERROR - Test FAILED: test_search_hotels_with_city_destination - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_search_hotels_with_city_destination_20260521_155146_639336.png
+2026-05-21 15:51:46,714 - conftest - INFO - Browser closed.
+2026-05-21 15:51:48,907 - conftest - INFO - Launching browser...
+2026-05-21 15:51:48,907 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 15:51:53,777 - conftest - ERROR - Test FAILED: test_apply_filters_and_select_first_hotel - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_apply_filters_and_select_first_hotel_20260521_155153_697378.png
+2026-05-21 15:51:53,782 - conftest - INFO - Browser closed.
+2026-05-21 16:03:28,369 - conftest - INFO - Launching browser...
+2026-05-21 16:03:28,369 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 16:03:35,767 - test_positive - INFO - Website Opened
+2026-05-21 16:03:36,124 - test_positive - INFO - Website URL, title, and page load verified
+2026-05-21 16:03:36,311 - test_positive - INFO - Initial popup closed
+2026-05-21 16:03:38,544 - test_positive - INFO - Hotels page opened directly
+2026-05-21 16:03:38,559 - test_positive - INFO - Hotels module opened successfully
+2026-05-21 16:04:01,915 - test_positive - INFO - Kolkata entered in Where To field, first dropdown selected, and Search clicked
+2026-05-21 16:04:01,934 - test_positive - INFO - Hotel search results opened successfully for Kolkata
+2026-05-21 16:04:14,235 - test_positive - INFO - Popup closed on hotels results page
+2026-05-21 16:04:21,042 - conftest - ERROR - Test FAILED: test_positive_hotel_booking_module_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_codex\screenshots\failed\test_positive_hotel_booking_module_flow_20260521_160420_969043.png
+2026-05-21 16:04:21,047 - conftest - INFO - Browser closed.
+2026-05-21 16:27:57,281 - conftest - INFO - Launching browser...
+2026-05-21 16:27:57,281 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 16:28:00,519 - test_e2e - INFO - Reading guest and payment test data
+2026-05-21 16:28:00,557 - test_e2e - INFO - Test data loaded
+2026-05-21 16:28:04,806 - test_e2e - INFO - Website Opened
+2026-05-21 16:28:05,090 - test_e2e - INFO - Initial Popup Closed
+2026-05-21 16:28:06,843 - test_e2e - INFO - Hotels page opened directly
+2026-05-21 16:28:30,441 - test_e2e - INFO - City entered and hotel search submitted
+2026-05-21 16:28:42,813 - test_e2e - INFO - Popup closed on hotels page
+2026-05-21 16:28:49,984 - conftest - ERROR - Test FAILED: test_complete_hotel_booking_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_selenium_POM\screenshots\failed\test_complete_hotel_booking_flow_20260521_162849_896123.png
+2026-05-21 16:28:49,990 - conftest - INFO - Browser closed.
+2026-05-21 17:33:40,383 - conftest - INFO - Launching browser...
+2026-05-21 17:33:40,383 - conftest - INFO - Browser selected: chrome, headless=False
+2026-05-21 17:33:45,564 - test_e2e - INFO - Reading guest and payment test data
+2026-05-21 17:33:45,607 - test_e2e - INFO - Test data loaded
+2026-05-21 17:33:52,004 - test_e2e - INFO - Website Opened
+2026-05-21 17:33:52,602 - test_e2e - INFO - Initial Popup Closed
+2026-05-21 17:33:57,907 - test_e2e - INFO - Hotels page opened directly
+2026-05-21 17:34:21,282 - test_e2e - INFO - City entered and hotel search submitted
+2026-05-21 17:34:33,630 - test_e2e - INFO - Popup closed on hotels page
+2026-05-21 17:34:40,661 - conftest - ERROR - Test FAILED: test_complete_hotel_booking_flow - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Selenium_Capstone_prohect\Goibibo_automation_selenium_POM\screenshots\failed\test_complete_hotel_booking_flow_20260521_173440_507268.png
+2026-05-21 17:34:40,668 - conftest - INFO - Browser closed.
