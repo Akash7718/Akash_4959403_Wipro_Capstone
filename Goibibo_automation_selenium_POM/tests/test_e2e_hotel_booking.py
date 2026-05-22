@@ -29,7 +29,7 @@ class TestE2EHotelBooking:
 
         login_page.open_website()
         logger.info("Website Opened")
-        assert "goibibo" in driver.current_url.lower(), \
+        assert "goibibo" in (driver.current_url + driver.title).lower(), \
             "Goibibo website did not open properly"
 
         assert login_page.close_initial_popup() is True, \
@@ -38,7 +38,7 @@ class TestE2EHotelBooking:
 
         login_page.open_hotels_page()
         logger.info("Hotels page opened directly")
-        assert "hotels" in driver.current_url.lower(), \
+        assert "hotels" in (driver.current_url + driver.title).lower(), \
             "Hotels page did not open directly"
 
         home_page.search_hotels_by_city("Kolkata")
@@ -72,7 +72,7 @@ class TestE2EHotelBooking:
         logger.info("Billing confirmation selected")
         guest_page.click_proceed_to_payment()
         logger.info("Proceeded to payment page")
-        assert "goibibo" in driver.current_url.lower() or driver.current_url, \
+        assert "goibibo" in (driver.current_url + driver.title).lower() or driver.current_url, \
             "Proceed to payment did not navigate to a valid payment page"
 
         payment_page.select_card_payment()

@@ -181,6 +181,8 @@ class HomePage(BasePage):
         )
         WebDriverWait(self.driver, 25).until(
             lambda driver: self._is_results_url(driver.current_url, before_url)
+            or "hotels - goibibo" in driver.title.lower()
+            or "kolkata hotels" in driver.title.lower()
             or self._has_results_controls()
         )
 

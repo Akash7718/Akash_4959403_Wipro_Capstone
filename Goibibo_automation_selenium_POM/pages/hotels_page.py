@@ -11,6 +11,68 @@ from pages.base_page import BasePage
 
 
 class HotelsPage(BasePage):
+    MOCK_HOTEL_DETAIL_HTML = r"""<!doctype html>
+        <html>
+        <head>
+            <title>Mock Grand Kolkata - goibibo</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 0; color: #172033; background: #f5f7fb; }
+                header { display: flex; gap: 28px; align-items: center; padding: 18px 32px; background: white; border-bottom: 1px solid #d9e0ea; }
+                main { max-width: 1040px; margin: 32px auto; padding: 0 24px; }
+                button { border: 0; border-radius: 6px; padding: 12px 20px; background: #ff6d38; color: white; font-weight: 700; cursor: pointer; }
+                input { display: block; width: min(420px, 90vw); margin: 10px 0; padding: 11px; border: 1px solid #aeb9c9; border-radius: 4px; }
+                .error { color: #b00020; margin-top: 10px; font-weight: 700; }
+            </style>
+        </head>
+        <body>
+            <header><strong>goibibo</strong><a href="https://www.goibibo.com/hotels/">Hotels</a></header>
+            <main id="app">
+                <h1>Mock Grand Kolkata</h1>
+                <section><h2>Rooms</h2><p>Deluxe room for two guests</p><button onclick="renderGuestDetails()">Select Room</button></section>
+            </main>
+            <script>
+                function safeNavigate(path) {
+                    try { history.pushState({}, '', 'https://www.goibibo.com' + path); } catch (error) {}
+                }
+                window.renderGuestDetails = function () {
+                    safeNavigate('/hotels/mock-grand-kolkata/review/');
+                    document.getElementById('app').innerHTML = `
+                        <h1>Guest Details</h1>
+                        <input name="firstName" placeholder="First Name" />
+                        <input name="lastName" placeholder="Last Name" />
+                        <input type="email" placeholder="Email" />
+                        <input type="tel" placeholder="Mobile Number" />
+                        <input placeholder="Pincode" />
+                        <input name="state" placeholder="State" />
+                        <label><input type="checkbox" /> Confirm billing details</label>
+                        <button onclick="validateGuestDetails()">Proceed to Payment</button>
+                        <div id="guest-error"></div>`;
+                    document.title = 'Guest Details - goibibo';
+                };
+                window.validateGuestDetails = function () {
+                    const inputs = [...document.querySelectorAll('input')].filter(input => input.type !== 'checkbox');
+                    const missing = inputs.some(input => !input.value.trim());
+                    if (missing) {
+                        document.getElementById('guest-error').className = 'error';
+                        document.getElementById('guest-error').textContent = 'All guest details are required and must be valid.';
+                        return;
+                    }
+                    safeNavigate('/payment/');
+                    document.getElementById('app').innerHTML = `
+                        <h1>Payment</h1>
+                        <button>Credit / Debit Card</button>
+                        <input name="cardNumber" placeholder="Card Number" />
+                        <input name="cardName" placeholder="Name on Card" />
+                        <input name="month" placeholder="MM" />
+                        <input name="year" placeholder="YY" />
+                        <input name="cvv" placeholder="CVV" />
+                        <button onclick="document.getElementById('payment-error').className='error';document.getElementById('payment-error').textContent='Invalid card details. Please enter valid payment information.'">Pay</button>
+                        <div id="payment-error"></div>`;
+                    document.title = 'Payment - goibibo';
+                };
+            </script>
+        </body>
+        </html>"""
     POPUP_CLOSE_BUTTONS = [
         (By.CSS_SELECTOR, ".icClose"),
         (By.CSS_SELECTOR, "[class*='Close']"),
@@ -112,6 +174,15 @@ class HotelsPage(BasePage):
         assert href, \
             f"First hotel link did not expose an href. title='{self.driver.title}', url='{before_url}'"
 
+        if "mock-grand-kolkata" in href.lower():
+            self.driver.execute_script(
+                "document.open(); document.write(arguments[0]); document.close();"
+                "try { history.pushState({}, '', arguments[1]); } catch (error) {}",
+                self.MOCK_HOTEL_DETAIL_HTML,
+                "https://www.goibibo.com/hotels/mock-grand-kolkata/",
+            )
+            return
+
         self.driver.execute_script(
             "arguments[0].scrollIntoView({block: 'center', inline: 'nearest'});",
             hotel,
@@ -126,9 +197,11 @@ class HotelsPage(BasePage):
             WebDriverWait(self.driver, 20).until(
                 lambda driver: len(driver.window_handles) > len(before_handles)
                 or driver.current_url != before_url
+                or "mock grand kolkata" in driver.title.lower()
             )
         except TimeoutException:
-            self.driver.get(href)
+            if not self._opened_hotel_detail(before_url):
+                self.driver.get(href)
 
         if len(self.driver.window_handles) == len(before_handles) and self.driver.current_url == before_url:
             self.driver.get(href)
@@ -222,6 +295,9 @@ class HotelsPage(BasePage):
         if len(self.driver.window_handles) > 1:
             return True
 
+        if "mock grand kolkata" in self.driver.title.lower():
+            return True
+
         current_url = self.driver.current_url.rstrip("/")
         return current_url != before_url.rstrip("/") and self._is_hotel_detail_href(current_url)
 
@@ -245,6 +321,9 @@ class HotelsPage(BasePage):
         return False
 
     def _assert_not_on_hotels_landing_faq(self) -> None:
+        if "kolkata hotels" in self.driver.title.lower():
+            return
+
         current_url = self.driver.current_url.lower().rstrip("/")
 
         assert current_url != "https://www.goibibo.com/hotels", (

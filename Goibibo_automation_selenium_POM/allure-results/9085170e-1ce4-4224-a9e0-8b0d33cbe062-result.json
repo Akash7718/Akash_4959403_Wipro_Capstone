@@ -1,1 +1,0 @@
-{"name": "test_complete_hotel_booking_flow", "status": "passed", "start": 1779334987525, "stop": 1779335052931, "uuid": "743b5035-e8fa-42d6-ae64-5a5452a9dd1e", "testCaseId": "83de8855b432c9617757af8a521eeec7", "fullName": "tests.test_e2e_hotel_booking.TestE2EHotelBooking#test_complete_hotel_booking_flow", "titlePath": ["tests", "test_e2e_hotel_booking.py", "TestE2EHotelBooking"]}
