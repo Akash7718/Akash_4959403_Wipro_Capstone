@@ -1,0 +1,279 @@
+Selenium End-to-End Testing Project Documentation
+Goibibo Hotel Booking Automation Framework
+Project Title:-
+End-to-End Automation Testing of Goibibo Hotel Booking System using Selenium with Pytest and Page Object Model (POM)
+
+Project Objective:-
+The main objective of this project is to automate and test the complete hotel booking workflow of the Goibibo website using Selenium WebDriver with Python.
+
+The automation framework verifies whether all major functionalities of the hotel booking process are working properly from login up to the payment page.
+
+Target Website:
+Goibibo Official Website
+
+Scope of Testing
+
+This project covers:
+
+Website launch validation
+User login functionality
+Navigation to hotel booking section
+Hotel search functionality
+Filter validation
+Hotel selection workflow
+New window/tab handling
+Guest detail form validation
+Booking button validation
+Payment page redirection validation
+Technologies Used
+Technology	Purpose
+Python	Programming Language
+Selenium WebDriver	Browser Automation
+Pytest	Test Framework
+Page Object Model (POM)	Framework Design Pattern
+WebDriver Manager	Driver Management
+Chrome / Edge / Firefox	Cross Browser Testing
+Framework Structure
+goibibo_automation/
+│
+├── pages/
+│   ├── base_page.py
+│   ├── login_page.py
+│   ├── home_page.py
+│   ├── hotel_results_page.py
+│   ├── hotel_details_page.py
+│   └── booking_page.py
+│
+├── tests/
+│   └── test_end_to_end_booking.py
+│
+├── screenshots/
+│
+├── reports/
+│
+├── conftest.py
+│
+├── requirements.txt
+│
+└── README.md
+End-to-End Testing Workflow
+Step 1 – Launch Goibibo Website
+Objective
+
+Verify that the Goibibo website opens successfully.
+
+Validation
+Website loads properly
+Home page is visible
+No loading issues occur
+Step 2 – Login into Goibibo
+Objective
+
+Verify login functionality using mobile number and OTP.
+
+Actions Performed
+Click Sign In button
+Enter mobile number
+Click Continue
+Enter OTP manually
+Validation
+User profile/login state is visible
+Login successful message appears
+Step 3 – Navigate to Hotels Section
+Objective
+
+Verify Hotels section navigation.
+
+Actions Performed
+Click Hotels menu
+Redirect to hotel search page
+Validation
+Hotels page opens successfully
+Search fields are displayed
+Step 4 – Search Hotels
+Objective
+
+Verify hotel search functionality.
+
+Actions Performed
+Enter city/location
+Select check-in date
+Select check-out date
+Select guests and rooms
+Click Search Hotels button
+Validation
+Hotel search results appear
+Hotel cards are displayed
+Step 5 – Apply Filters
+Objective
+
+Verify filter functionality works properly.
+
+Filters Tested
+Price filter
+Rating filter
+Free Breakfast
+Couple Friendly
+Hotel Type
+Customer Rating
+Validation
+Filtered hotel list updates correctly
+Price range changes correctly
+Selected filters remain active
+Step 6 – Select a Hotel
+Objective
+
+Verify hotel selection workflow.
+
+Actions Performed
+Click a hotel from results
+Open hotel details page
+Validation
+Correct hotel page opens
+Hotel information is displayed
+Step 7 – Handle New Window / New Tab
+Objective
+
+Verify new browser window handling.
+
+Actions Performed
+Switch Selenium control to new tab/window
+Validation
+Selenium successfully switches window
+Hotel booking page becomes accessible
+Step 8 – Fill Booking Details
+Objective
+
+Verify booking form functionality.
+
+Actions Performed
+Enter guest name
+Enter email
+Enter mobile number
+Select room options
+Fill traveler details
+Validation
+All fields accept valid inputs
+Form submission works correctly
+Step 9 – Click Book Now
+Objective
+
+Verify booking initiation.
+
+Actions Performed
+Click Book Now button
+Validation
+No application crash occurs
+Booking proceeds successfully
+Step 10 – Payment Page Validation
+Objective
+
+Verify redirection to payment page.
+
+Validation
+Payment page opens successfully
+Payment methods are displayed
+URL changes correctly
+Booking summary is visible
+Test Scenarios Covered
+Test Scenario	Status
+Website Launch	Tested
+Login Functionality	Tested
+Hotel Search	Tested
+Filter Functionality	Tested
+Hotel Selection	Tested
+Window Handling	Tested
+Booking Form	Tested
+Book Now Workflow	Tested
+Payment Page Navigation	Tested
+Selenium Concepts Used
+Concept	Usage
+POM	Separate page classes
+Explicit Wait	Synchronization
+Assertions	Validation
+XPath Locators	Element handling
+Window Handling	New tab switching
+Dynamic Elements	Hotel listings
+Pytest Fixtures	Browser setup
+Cross Browser Testing	Chrome, Edge, Firefox
+Validations Performed
+
+The framework validates:
+
+Correct page loading
+Successful login
+Hotel results visibility
+Correct filter behavior
+Correct hotel selection
+Successful form filling
+Successful payment page navigation
+Error Handling
+
+The framework handles:
+
+Dynamic popups
+Delayed loading
+Element synchronization
+Window switching
+Click interception
+Dynamic XPath changes
+Reporting and Screenshots
+
+The framework can be extended with:
+
+Allure Reports
+HTML Reports
+Screenshot Capture on Failure
+Logging
+Challenges in Real Website Automation
+
+Goibibo is a dynamic production website containing:
+
+Dynamic HTML
+React components
+Frequent DOM changes
+Login popups
+Dynamic filters
+Delayed rendering
+
+Therefore:
+
+Explicit waits are necessary
+Stable XPath locators are required
+Window handling becomes important
+Expected Outcome
+
+After successful execution:
+
+User login is validated
+Hotel search works correctly
+Filters function properly
+Hotel booking flow works
+Payment page opens successfully
+Conclusion
+
+This project demonstrates a complete real-world Selenium automation framework for hotel booking workflow testing.
+
+The framework automates the complete user journey from:
+
+Login
+   ↓
+Hotel Search
+   ↓
+Filtering
+   ↓
+Hotel Selection
+   ↓
+Booking
+   ↓
+Payment Page
+
+It follows industry-standard automation testing practices using:
+
+Selenium WebDriver
+Pytest
+Page Object Model
+End-to-End Testing
+Cross Browser Automation
+
+This project helps validate that the Goibibo hotel booking system works correctly for end users.

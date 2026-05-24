@@ -1,0 +1,10 @@
+2026-05-22 22:28:10,835 - behave - INFO - Test suite started
+2026-05-22 22:28:10,838 - behave - INFO - Starting scenario: Hotel search returns results
+2026-05-22 22:28:42,919 - behave - INFO - Opened Goibibo website
+2026-05-22 22:29:12,226 - behave - INFO - Initial popup closed
+2026-05-22 22:29:17,290 - behave - INFO - Hotels menu clicked
+2026-05-22 22:29:22,548 - behave - INFO - City entered
+2026-05-22 22:29:22,608 - behave - INFO - Search hotels clicked
+2026-05-22 22:30:26,324 - behave - ERROR - Step FAILED: hotels are displayed in search results - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Capstone_project\Goibibo_automation_BDD\screenshots\hotels_are_displayed_in_search_results_20260522_223026.png
+2026-05-22 22:30:28,762 - behave - INFO - Scenario finished: Hotel search returns results - Status: Status.failed
+2026-05-22 22:30:32,818 - behave - INFO - Test suite completed

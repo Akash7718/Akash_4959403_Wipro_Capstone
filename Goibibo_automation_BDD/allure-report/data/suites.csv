@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","65833","Guest details form accepts valid data","","2026-05-23","passed","2026-05-23","","","",""
+"","44580","Hotel search returns results","","2026-05-23","passed","2026-05-23","","","",""
+"","107833","Complete hotel booking from search to payment","","2026-05-23","passed","2026-05-23","","","",""
+"","102750","Payment fails with invalid card details","","2026-05-23","passed","2026-05-23","","","",""
+"","68877","Booking fails with empty guest details","","2026-05-23","passed","2026-05-23","","","",""
+"","57007","Room selection works for first hotel","","2026-05-23","passed","2026-05-23","","","",""

@@ -1,0 +1,11 @@
+2026-05-22 22:48:42,419 - behave - INFO - Test suite started
+2026-05-22 22:48:42,424 - behave - INFO - Starting scenario: Room selection works for first hotel
+2026-05-22 22:49:16,856 - behave - INFO - Opened Goibibo website
+2026-05-22 22:49:46,548 - behave - INFO - Initial popup closed
+2026-05-22 22:49:51,599 - behave - INFO - Hotels menu clicked
+2026-05-22 22:49:56,955 - behave - INFO - City entered
+2026-05-22 22:49:57,032 - behave - INFO - Search hotels clicked
+2026-05-22 22:51:33,000 - behave - INFO - Filters applied
+2026-05-22 22:52:23,000 - behave - ERROR - Step FAILED: I click the first hotel - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Capstone_project\Goibibo_automation_BDD\screenshots\I_click_the_first_hotel_20260522_225222.png
+2026-05-22 22:52:25,505 - behave - INFO - Scenario finished: Room selection works for first hotel - Status: Status.failed
+2026-05-22 22:52:25,511 - behave - INFO - Test suite completed

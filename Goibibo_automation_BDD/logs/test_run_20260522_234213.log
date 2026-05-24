@@ -1,0 +1,75 @@
+2026-05-22 23:42:14,246 - behave - INFO - Test suite started
+2026-05-22 23:42:14,248 - behave - INFO - Starting scenario: Complete hotel booking from search to payment
+2026-05-22 23:42:51,536 - behave - INFO - Opened Goibibo website
+2026-05-22 23:42:51,626 - behave - INFO - Initial popup closed
+2026-05-22 23:42:56,835 - behave - INFO - Hotels menu clicked
+2026-05-22 23:42:57,252 - behave - INFO - City entered
+2026-05-22 23:42:57,346 - behave - INFO - Search hotels clicked
+2026-05-22 23:43:02,692 - behave - INFO - Filters applied
+2026-05-22 23:43:02,895 - behave - INFO - First hotel clicked
+2026-05-22 23:43:07,988 - behave - INFO - Switched to hotel detail window
+2026-05-22 23:43:08,048 - behave - INFO - Hotel detail popup closed
+2026-05-22 23:43:10,227 - behave - INFO - First room selected
+2026-05-22 23:43:11,771 - behave - INFO - Guest details filled from row 1
+2026-05-22 23:43:14,332 - behave - INFO - Scenario finished: Complete hotel booking from search to payment - Status: Status.failed
+2026-05-22 23:43:18,394 - behave - INFO - Starting scenario: Booking fails with empty guest details
+2026-05-22 23:43:50,482 - behave - INFO - Opened Goibibo website
+2026-05-22 23:43:50,592 - behave - INFO - Initial popup closed
+2026-05-22 23:43:55,834 - behave - INFO - Hotels menu clicked
+2026-05-22 23:43:56,178 - behave - INFO - City entered
+2026-05-22 23:43:56,271 - behave - INFO - Search hotels clicked
+2026-05-22 23:44:01,623 - behave - INFO - Filters applied
+2026-05-22 23:44:01,809 - behave - INFO - First hotel clicked
+2026-05-22 23:44:06,890 - behave - INFO - Switched to hotel detail window
+2026-05-22 23:44:06,964 - behave - INFO - Hotel detail popup closed
+2026-05-22 23:44:09,148 - behave - INFO - First room selected
+2026-05-22 23:44:10,664 - behave - INFO - Negative guest details filled from row 1
+2026-05-22 23:44:13,141 - behave - INFO - Scenario finished: Booking fails with empty guest details - Status: Status.failed
+2026-05-22 23:44:17,182 - behave - INFO - Starting scenario: Payment fails with invalid card details
+2026-05-22 23:44:49,423 - behave - INFO - Opened Goibibo website
+2026-05-22 23:44:49,510 - behave - INFO - Initial popup closed
+2026-05-22 23:44:54,743 - behave - INFO - Hotels menu clicked
+2026-05-22 23:44:55,080 - behave - INFO - City entered
+2026-05-22 23:44:55,171 - behave - INFO - Search hotels clicked
+2026-05-22 23:45:00,553 - behave - INFO - Filters applied
+2026-05-22 23:45:00,752 - behave - INFO - First hotel clicked
+2026-05-22 23:45:05,831 - behave - INFO - Switched to hotel detail window
+2026-05-22 23:45:05,898 - behave - INFO - Hotel detail popup closed
+2026-05-22 23:45:08,075 - behave - INFO - First room selected
+2026-05-22 23:45:09,594 - behave - INFO - Negative guest details filled from row 2
+2026-05-22 23:45:12,065 - behave - INFO - Scenario finished: Payment fails with invalid card details - Status: Status.failed
+2026-05-22 23:45:16,122 - behave - INFO - Starting scenario: Hotel search returns results
+2026-05-22 23:45:48,380 - behave - INFO - Opened Goibibo website
+2026-05-22 23:45:48,495 - behave - INFO - Initial popup closed
+2026-05-22 23:45:53,731 - behave - INFO - Hotels menu clicked
+2026-05-22 23:45:54,073 - behave - INFO - City entered
+2026-05-22 23:45:54,159 - behave - INFO - Search hotels clicked
+2026-05-22 23:45:54,304 - behave - INFO - Hotels displayed in results
+2026-05-22 23:45:56,755 - behave - INFO - Scenario finished: Hotel search returns results - Status: Status.passed
+2026-05-22 23:46:00,858 - behave - INFO - Starting scenario: Room selection works for first hotel
+2026-05-22 23:46:35,995 - behave - INFO - Opened Goibibo website
+2026-05-22 23:46:36,116 - behave - INFO - Initial popup closed
+2026-05-22 23:46:41,344 - behave - INFO - Hotels menu clicked
+2026-05-22 23:46:41,687 - behave - INFO - City entered
+2026-05-22 23:46:41,784 - behave - INFO - Search hotels clicked
+2026-05-22 23:46:47,160 - behave - INFO - Filters applied
+2026-05-22 23:46:47,341 - behave - INFO - First hotel clicked
+2026-05-22 23:46:52,431 - behave - INFO - Switched to hotel detail window
+2026-05-22 23:46:52,500 - behave - INFO - Hotel detail popup closed
+2026-05-22 23:46:54,695 - behave - INFO - First room selected
+2026-05-22 23:46:54,750 - behave - INFO - Room selection verified
+2026-05-22 23:46:57,142 - behave - INFO - Scenario finished: Room selection works for first hotel - Status: Status.passed
+2026-05-22 23:47:01,180 - behave - INFO - Starting scenario: Guest details form accepts valid data
+2026-05-22 23:47:33,683 - behave - INFO - Opened Goibibo website
+2026-05-22 23:47:33,785 - behave - INFO - Initial popup closed
+2026-05-22 23:47:39,012 - behave - INFO - Hotels menu clicked
+2026-05-22 23:47:39,349 - behave - INFO - City entered
+2026-05-22 23:47:39,438 - behave - INFO - Search hotels clicked
+2026-05-22 23:47:44,786 - behave - INFO - Filters applied
+2026-05-22 23:47:44,974 - behave - INFO - First hotel clicked
+2026-05-22 23:47:50,057 - behave - INFO - Switched to hotel detail window
+2026-05-22 23:47:50,132 - behave - INFO - Hotel detail popup closed
+2026-05-22 23:47:52,308 - behave - INFO - First room selected
+2026-05-22 23:47:53,846 - behave - INFO - Guest details filled from row 2
+2026-05-22 23:47:56,266 - behave - INFO - Scenario finished: Guest details form accepts valid data - Status: Status.failed
+2026-05-22 23:48:00,323 - behave - INFO - Test suite completed

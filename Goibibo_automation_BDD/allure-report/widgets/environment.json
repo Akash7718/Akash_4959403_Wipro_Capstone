@@ -1,0 +1,1 @@
+[{"values":["Goibibo Automation BDD"],"name":"Project"},{"values":["Behave + Selenium"],"name":"Framework"},{"values":["chrome"],"name":"Browser"},{"values":["https://www.goibibo.com/hotels/"],"name":"BaseUrl"},{"values":["False"],"name":"Headless"},{"values":["Goibibo Hotels"],"name":"Application"}]

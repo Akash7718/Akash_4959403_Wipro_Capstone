@@ -1,0 +1,49 @@
+2026-05-22 23:59:57,521 - behave - INFO - Test suite started
+2026-05-22 23:59:57,523 - behave - INFO - Starting scenario: Complete hotel booking from search to payment
+2026-05-23 00:00:43,421 - behave - INFO - Opened Goibibo website
+2026-05-23 00:00:43,430 - behave - INFO - Initial popup closed
+2026-05-23 00:00:48,589 - behave - INFO - Hotels menu clicked
+2026-05-23 00:00:50,382 - behave - INFO - City entered
+2026-05-23 00:00:50,468 - behave - INFO - Search hotels clicked
+2026-05-23 00:00:56,311 - behave - INFO - Filters applied
+2026-05-23 00:00:56,423 - behave - INFO - First hotel clicked
+2026-05-23 00:01:01,431 - behave - INFO - Switched to hotel detail window
+2026-05-23 00:01:01,439 - behave - INFO - Hotel detail popup closed
+2026-05-23 00:01:03,545 - behave - INFO - First room selected
+2026-05-23 00:01:04,962 - behave - INFO - Guest details filled from row 1
+2026-05-23 00:01:08,187 - behave - INFO - Pincode and state filled from row 1
+2026-05-23 00:01:12,598 - behave - INFO - Billing details saved and confirmed
+2026-05-23 00:01:16,247 - behave - INFO - Proceeded to payment
+2026-05-23 00:01:28,703 - behave - INFO - Card payment selected
+2026-05-23 00:01:52,439 - behave - INFO - Card details filled from row 1
+2026-05-23 00:01:55,547 - behave - INFO - Pay button clicked
+2026-05-23 00:01:55,555 - behave - INFO - E2E booking flow reached payment submission successfully
+2026-05-23 00:01:58,002 - behave - INFO - Scenario finished: Complete hotel booking from search to payment - Status: Status.passed
+2026-05-23 00:01:58,006 - behave - INFO - Starting scenario: Booking fails with empty guest details
+2026-05-23 00:02:34,587 - behave - INFO - Opened Goibibo website
+2026-05-23 00:02:34,600 - behave - INFO - Initial popup closed
+2026-05-23 00:02:39,778 - behave - INFO - Hotels menu clicked
+2026-05-23 00:02:40,056 - behave - INFO - City entered
+2026-05-23 00:02:40,070 - behave - INFO - Search hotels clicked
+2026-05-23 00:02:45,284 - behave - INFO - Filters applied
+2026-05-23 00:02:45,417 - behave - INFO - First hotel clicked
+2026-05-23 00:02:50,425 - behave - INFO - Switched to hotel detail window
+2026-05-23 00:02:50,433 - behave - INFO - Hotel detail popup closed
+2026-05-23 00:02:52,546 - behave - INFO - First room selected
+2026-05-23 00:02:56,247 - behave - INFO - Negative guest details filled from row 1
+2026-05-23 00:03:00,703 - behave - INFO - Negative pincode/state filled from row 1
+2026-05-23 00:03:03,840 - behave - INFO - Invalid guest details were blocked with validation
+2026-05-23 00:03:06,293 - behave - INFO - Scenario finished: Booking fails with empty guest details - Status: Status.passed
+2026-05-23 00:03:10,382 - behave - INFO - Starting scenario: Payment fails with invalid card details
+2026-05-23 00:03:23,409 - behave - ERROR - Step FAILED: I open Goibibo website - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Capstone_project\Goibibo_automation_BDD\screenshots\I_open_Goibibo_website_20260523_000323.png
+2026-05-23 00:03:25,727 - behave - INFO - Scenario finished: Payment fails with invalid card details - Status: Status.failed
+2026-05-23 00:03:25,732 - behave - INFO - Starting scenario: Hotel search returns results
+2026-05-23 00:03:33,549 - behave - ERROR - Step FAILED: I open Goibibo website - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Capstone_project\Goibibo_automation_BDD\screenshots\I_open_Goibibo_website_20260523_000333.png
+2026-05-23 00:03:35,823 - behave - INFO - Scenario finished: Hotel search returns results - Status: Status.failed
+2026-05-23 00:03:35,828 - behave - INFO - Starting scenario: Room selection works for first hotel
+2026-05-23 00:03:43,234 - behave - ERROR - Step FAILED: I open Goibibo website - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Capstone_project\Goibibo_automation_BDD\screenshots\I_open_Goibibo_website_20260523_000343.png
+2026-05-23 00:03:45,535 - behave - INFO - Scenario finished: Room selection works for first hotel - Status: Status.failed
+2026-05-23 00:03:45,539 - behave - INFO - Starting scenario: Guest details form accepts valid data
+2026-05-23 00:03:52,687 - behave - ERROR - Step FAILED: I open Goibibo website - Screenshot: C:\Users\KIIT\OneDrive\Desktop\Capstone_project\Goibibo_automation_BDD\screenshots\I_open_Goibibo_website_20260523_000352.png
+2026-05-23 00:03:54,952 - behave - INFO - Scenario finished: Guest details form accepts valid data - Status: Status.failed
+2026-05-23 00:03:54,956 - behave - INFO - Test suite completed
